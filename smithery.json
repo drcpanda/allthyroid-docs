@@ -1,0 +1,19 @@
+{
+  "name": "allthyroid-mcp",
+  "displayName": "AllThyroid MCP Server",
+  "description": "Remote Streamable HTTP MCP server for evidence-based thyroid monographs, ATA/AACE lab reference ranges, and NCBI PubMed thyroid research (allthyroid.com). Zero PHI stored.",
+  "homepage": "https://allthyroid.com/",
+  "transport": {
+    "type": "http",
+    "url": "https://allthyroid.com/mcp"
+  },
+  "serverCard": "https://allthyroid.com/.well-known/mcp/server-card.json",
+  "tags": [
+    "healthcare",
+    "medical",
+    "thyroid",
+    "endocrinology",
+    "pubmed",
+    "clinical-decision-support"
+  ]
+}

@@ -28,7 +28,7 @@ Copy-paste-ready listings for submitting **`https://allthyroid.com/`** across AI
 
 ### Ready-to-Paste `awesome-mcp-servers` Markdown Line
 ```markdown
-- [drcpanda/allthyroid-docs](https://github.com/drcpanda/allthyroid-docs) 🌐 🩺 - Remote Streamable HTTP MCP server for [AllThyroid](https://allthyroid.com/) offering NCBI PubMed thyroid research lookup and ATA/AACE adult & pregnancy thyroid lab reference ranges (TSH, FT4, FT3, TPOAb). Zero PHI stored.
+- [drcpanda/allthyroid-docs](https://github.com/drcpanda/allthyroid-docs) 🎖️ ☁️ - Remote Streamable HTTP MCP server for [AllThyroid](https://allthyroid.com/) offering NCBI PubMed thyroid research lookup and ATA/AACE adult & pregnancy thyroid lab reference ranges (TSH, FT4, FT3, TPOAb). Zero PHI stored.
 ```
 
 ---

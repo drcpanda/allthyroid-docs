@@ -65,6 +65,14 @@
 
 ## 🤖 Agent-Native & Open-Access Developer Endpoints
 
+Install the **AllThyroid Clinical Knowledge** skill in any Agent Skills-compatible coding agent:
+
+```bash
+npx skills add drcpanda/allthyroid-docs
+```
+
+*(See [`SKILL.md`](./SKILL.md) and [`https://allthyroid.com/.well-known/agent-skills/index.json`](https://allthyroid.com/.well-known/agent-skills/index.json).)*
+
 `allthyroid.com` exposes machine-readable clinical discovery and REST endpoints:
 
 | Standard | URL |
